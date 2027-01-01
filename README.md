@@ -72,76 +72,76 @@ The global transactional email API and cloud email delivery market is estimated 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Nodemailer](https://github.com/nodemailer/nodemailer)** [![GitHub stars](https://img.shields.io/github/stars/nodemailer/nodemailer?style=social&color=white)](https://github.com/nodemailer/nodemailer/stargazers)  
+- **[Nodemailer](https://github.com/nodemailer/nodemailer)** [![GitHub_Stars](https://img.shields.io/github/stars/nodemailer/nodemailer?style=social&color=white)](https://github.com/nodemailer/nodemailer/stargazers)  
   De facto standard zero-dependency Node.js module for sending transactional emails via SMTP, SES transports, OAuth2, and DKIM signing.
 
-- **[MJML](https://github.com/mjmlio/mjml)** [![GitHub stars](https://img.shields.io/github/stars/mjmlio/mjml?style=social&color=white)](https://github.com/mjmlio/mjml/stargazers)  
+- **[MJML](https://github.com/mjmlio/mjml)** [![GitHub_Stars](https://img.shields.io/github/stars/mjmlio/mjml?style=social&color=white)](https://github.com/mjmlio/mjml/stargazers)  
   Open-source responsive email markup framework that transpiles clean semantic tags into battle-tested, cross-client HTML tables compatible with Outlook and Gmail.
 
-- **[Listmonk](https://github.com/knadh/listmonk)** [![GitHub stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers)  
+- **[Listmonk](https://github.com/knadh/listmonk)** [![GitHub_Stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers)  
   High-performance self-hosted email engine written in Go featuring a fast transactional API (`POST /api/tx`), templating, and PostgreSQL storage.
 
-- **[React Email](https://github.com/resend/react-email)** [![GitHub stars](https://img.shields.io/github/stars/resend/react-email?style=social&color=white)](https://github.com/resend/react-email/stargazers)  
+- **[React Email](https://github.com/resend/react-email)** [![GitHub_Stars](https://img.shields.io/github/stars/resend/react-email?style=social&color=white)](https://github.com/resend/react-email/stargazers)  
   Modern open-source collection of high-quality, unstyled components for building and previewing responsive transactional emails using React and TypeScript.
 
-- **[Postal](https://github.com/postalserver/postal)** [![GitHub stars](https://img.shields.io/github/stars/postalserver/postal?style=social&color=white)](https://github.com/postalserver/postal/stargazers)  
+- **[Postal](https://github.com/postalserver/postal)** [![GitHub_Stars](https://img.shields.io/github/stars/postalserver/postal?style=social&color=white)](https://github.com/postalserver/postal/stargazers)  
   Complete, full-featured open-source mail delivery platform built specifically for websites and web servers—acting as a self-hosted alternative to SendGrid, Mailgun, and Postmark with HTTP APIs, SMTP, and webhook tracking.
 
-- **[MailHog](https://github.com/mailhog/MailHog)** [![GitHub stars](https://img.shields.io/github/stars/mailhog/MailHog?style=social&color=white)](https://github.com/mailhog/MailHog/stargazers)  
+- **[MailHog](https://github.com/mailhog/MailHog)** [![GitHub_Stars](https://img.shields.io/github/stars/mailhog/MailHog?style=social&color=white)](https://github.com/mailhog/MailHog/stargazers)  
   Popular Go-based open-source email testing sandbox that captures outbound SMTP traffic during development and exposes messages via web UI and JSON API.
 
-- **[Docker-Mailserver](https://github.com/docker-mailserver/docker-mailserver)** [![GitHub stars](https://img.shields.io/github/stars/docker-mailserver/docker-mailserver?style=social&color=white)](https://github.com/docker-mailserver/docker-mailserver/stargazers)  
+- **[Docker-Mailserver](https://github.com/docker-mailserver/docker-mailserver)** [![GitHub_Stars](https://img.shields.io/github/stars/docker-mailserver/docker-mailserver?style=social&color=white)](https://github.com/docker-mailserver/docker-mailserver/stargazers)  
   Production-ready, full-stack containerized mail server combining Postfix, Dovecot, Rspamd, and OpenDKIM.
 
-- **[Stalwart Mail Server](https://github.com/stalwartlabs/mail-server)** [![GitHub stars](https://img.shields.io/github/stars/stalwartlabs/mail-server?style=social&color=white)](https://github.com/stalwartlabs/mail-server/stargazers)  
+- **[Stalwart Mail Server](https://github.com/stalwartlabs/mail-server)** [![GitHub_Stars](https://img.shields.io/github/stars/stalwartlabs/mail-server?style=social&color=white)](https://github.com/stalwartlabs/mail-server/stargazers)  
   Modern, all-in-one open-source mail server and MTA written in Rust featuring JMAP, IMAP4, SMTP, built-in DMARC/DKIM/SPF/ARC authentication, and high-throughput queue management.
 
-- **[Mailpit](https://github.com/axllent/mailpit)** [![GitHub stars](https://img.shields.io/github/stars/axllent/mailpit?style=social&color=white)](https://github.com/axllent/mailpit/stargazers)  
+- **[Mailpit](https://github.com/axllent/mailpit)** [![GitHub_Stars](https://img.shields.io/github/stars/axllent/mailpit?style=social&color=white)](https://github.com/axllent/mailpit/stargazers)  
   Fast, lightweight open-source email and SMTP testing tool with a modern web UI, REST API, and HTML/link/spam checking for local transactional email development.
 
-- **[Rspamd](https://github.com/rspamd/rspamd)** [![GitHub stars](https://img.shields.io/github/stars/rspamd/rspamd?style=social&color=white)](https://github.com/rspamd/rspamd/stargazers)  
+- **[Rspamd](https://github.com/rspamd/rspamd)** [![GitHub_Stars](https://img.shields.io/github/stars/rspamd/rspamd?style=social&color=white)](https://github.com/rspamd/rspamd/stargazers)  
   High-speed open-source email filtering and authentication engine handling DKIM signing, ARC sealing, DMARC verification, and outbound spam protection.
 
-- **[Maddy Mail Server](https://github.com/foxcpp/maddy)** [![GitHub stars](https://img.shields.io/github/stars/foxcpp/maddy?style=social&color=white)](https://github.com/foxcpp/maddy/stargazers)  
+- **[Maddy Mail Server](https://github.com/foxcpp/maddy)** [![GitHub_Stars](https://img.shields.io/github/stars/foxcpp/maddy?style=social&color=white)](https://github.com/foxcpp/maddy/stargazers)  
   Composable, all-in-one open-source mail server written in Go combining SMTP MTA, IMAP, DKIM/SPF/DMARC enforcement, and clean single-binary deployment.
 
-- **[Mailu](https://github.com/Mailu/Mailu)** [![GitHub stars](https://img.shields.io/github/stars/Mailu/Mailu?style=social&color=white)](https://github.com/Mailu/Mailu/stargazers)  
+- **[Mailu](https://github.com/Mailu/Mailu)** [![GitHub_Stars](https://img.shields.io/github/stars/Mailu/Mailu?style=social&color=white)](https://github.com/Mailu/Mailu/stargazers)  
   Modular, Docker-based open-source mail server suite with an administrative web UI and API.
 
-- **[Maizzle](https://github.com/maizzle/maizzle)** [![GitHub stars](https://img.shields.io/github/stars/maizzle/maizzle?style=social&color=white)](https://github.com/maizzle/maizzle/stargazers)  
+- **[Maizzle](https://github.com/maizzle/maizzle)** [![GitHub_Stars](https://img.shields.io/github/stars/maizzle/maizzle?style=social&color=white)](https://github.com/maizzle/maizzle/stargazers)  
   Open-source email development framework powered by Tailwind CSS enabling rapid creation of responsive transactional email templates with automatic CSS inlining.
 
-- **[Lettre](https://github.com/lettre/lettre)** [![GitHub stars](https://img.shields.io/github/stars/lettre/lettre?style=social&color=white)](https://github.com/lettre/lettre/stargazers)  
+- **[Lettre](https://github.com/lettre/lettre)** [![GitHub_Stars](https://img.shields.io/github/stars/lettre/lettre?style=social&color=white)](https://github.com/lettre/lettre/stargazers)  
   Ergonomic, type-safe mailer library for Rust supporting asynchronous SMTP transport, TLS encryption, and MIME message building.
 
-- **[Haraka](https://github.com/haraka/Haraka)** [![GitHub stars](https://img.shields.io/github/stars/haraka/Haraka?style=social&color=white)](https://github.com/haraka/Haraka/stargazers)  
+- **[Haraka](https://github.com/haraka/Haraka)** [![GitHub_Stars](https://img.shields.io/github/stars/haraka/Haraka?style=social&color=white)](https://github.com/haraka/Haraka/stargazers)  
   Highly scalable, event-driven Node.js SMTP server with an extensive plugin architecture for outbound transactional relaying, inbound webhook parsing, and custom routing.
 
-- **[KumoMTA](https://github.com/KumoCorp/kumomta)** [![GitHub stars](https://img.shields.io/github/stars/KumoCorp/kumomta?style=social&color=white)](https://github.com/KumoCorp/kumomta/stargazers)  
+- **[KumoMTA](https://github.com/KumoCorp/kumomta)** [![GitHub_Stars](https://img.shields.io/github/stars/KumoCorp/kumomta?style=social&color=white)](https://github.com/KumoCorp/kumomta/stargazers)  
   High-performance, cloud-native open-source Message Transfer Agent (MTA) written in Rust engineered for massive transactional and commercial email sending with Lua policy scripting.
 
-- **[Symfony Mailer](https://github.com/symfony/mailer)** [![GitHub stars](https://img.shields.io/github/stars/symfony/mailer?style=social&color=white)](https://github.com/symfony/mailer/stargazers)  
+- **[Symfony Mailer](https://github.com/symfony/mailer)** [![GitHub_Stars](https://img.shields.io/github/stars/symfony/mailer?style=social&color=white)](https://github.com/symfony/mailer/stargazers)  
   Robust open-source PHP transactional email component supporting asynchronous queue transports, failover, and native drivers for major email APIs.
 
-- **[Plunk](https://github.com/useplunk/plunk)** [![GitHub stars](https://img.shields.io/github/stars/useplunk/plunk?style=social&color=white)](https://github.com/useplunk/plunk/stargazers)  
+- **[Plunk](https://github.com/useplunk/plunk)** [![GitHub_Stars](https://img.shields.io/github/stars/useplunk/plunk?style=social&color=white)](https://github.com/useplunk/plunk/stargazers)  
   Open-source email platform built on AWS SES offering an intuitive REST API for transactional emails, event triggers, and markdown/HTML templates.
 
-- **[go-mail](https://github.com/wneessen/go-mail)** [![GitHub stars](https://img.shields.io/github/stars/wneessen/go-mail?style=social&color=white)](https://github.com/wneessen/go-mail/stargazers)  
+- **[go-mail](https://github.com/wneessen/go-mail)** [![GitHub_Stars](https://img.shields.io/github/stars/wneessen/go-mail?style=social&color=white)](https://github.com/wneessen/go-mail/stargazers)  
   Comprehensive, zero-dependency Go library for building and sending transactional emails with modern TLS, DKIM signing, and SMTP pool support.
 
-- **[ZoneMTA](https://github.com/zone-eu/zone-mta)** [![GitHub stars](https://img.shields.io/github/stars/zone-eu/zone-mta?style=social&color=white)](https://github.com/zone-eu/zone-mta/stargazers)  
+- **[ZoneMTA](https://github.com/zone-eu/zone-mta)** [![GitHub_Stars](https://img.shields.io/github/stars/zone-eu/zone-mta?style=social&color=white)](https://github.com/zone-eu/zone-mta/stargazers)  
   Modular, Node.js-based outbound Message Transfer Agent featuring HTTP API mail submission, IP pool routing, DKIM signing, and PostgreSQL/MongoDB queue persistence.
 
-- **[WildDuck](https://github.com/nodemailer/wildduck)** [![GitHub stars](https://img.shields.io/github/stars/nodemailer/wildduck?style=social&color=white)](https://github.com/nodemailer/wildduck/stargazers)  
+- **[WildDuck](https://github.com/nodemailer/wildduck)** [![GitHub_Stars](https://img.shields.io/github/stars/nodemailer/wildduck?style=social&color=white)](https://github.com/nodemailer/wildduck/stargazers)  
   Scalable, MongoDB-backed cloud-native IMAP/POP3 and REST API mail storage server designed to pair with ZoneMTA.
 
-- **[GreenMail](https://github.com/greenmail-mail-test/greenmail)** [![GitHub stars](https://img.shields.io/github/stars/greenmail-mail-test/greenmail?style=social&color=white)](https://github.com/greenmail-mail-test/greenmail/stargazers)  
+- **[GreenMail](https://github.com/greenmail-mail-test/greenmail)** [![GitHub_Stars](https://img.shields.io/github/stars/greenmail-mail-test/greenmail?style=social&color=white)](https://github.com/greenmail-mail-test/greenmail/stargazers)  
   Open-source mock SMTP/IMAP/POP3 server for automated integration testing of transactional email pipelines in JVM and CI/CD suites.
 
-- **[Postfix](https://github.com/vdukhovni/postfix)** [![GitHub stars](https://img.shields.io/github/stars/vdukhovni/postfix?style=social&color=white)](https://github.com/vdukhovni/postfix/stargazers)  
+- **[Postfix](https://github.com/vdukhovni/postfix)** [![GitHub_Stars](https://img.shields.io/github/stars/vdukhovni/postfix?style=social&color=white)](https://github.com/vdukhovni/postfix/stargazers)  
   Industry-standard, battle-tested open-source Mail Transfer Agent renowned for security, speed, and reliability in high-volume transactional SMTP relay architectures.
 
-- **[Exim](https://github.com/Exim/exim)** [![GitHub stars](https://img.shields.io/github/stars/Exim/exim?style=social&color=white)](https://github.com/Exim/exim/stargazers)  
+- **[Exim](https://github.com/Exim/exim)** [![GitHub_Stars](https://img.shields.io/github/stars/Exim/exim?style=social&color=white)](https://github.com/Exim/exim/stargazers)  
   Flexible, feature-rich open-source Message Transfer Agent widely used across Linux servers for complex routing rules, rate limiting, and custom ACL filtering.
 
 
