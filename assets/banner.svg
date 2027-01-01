@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.5" opacity="0.25">
+    <line x1="0" y1="80" x2="1200" y2="80"/>
+    <line x1="0" y1="160" x2="1200" y2="160"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="320"/>
+    <line x1="400" y1="0" x2="400" y2="320"/>
+    <line x1="600" y1="0" x2="600" y2="320"/>
+    <line x1="800" y1="0" x2="800" y2="320"/>
+    <line x1="1000" y1="0" x2="1000" y2="320"/>
+  </g>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="180" cy="70" r="90" fill="#38bdf8" opacity="0.08">
+    <animate attributeName="cy" values="70;90;70" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="240" r="110" fill="#c084fc" opacity="0.08">
+    <animate attributeName="cy" values="240;215;240" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Flowing Email Packet Lines -->
+  <g fill="none" stroke="url(#accentGrad)" stroke-width="2" opacity="0.45">
+    <path d="M 60 255 Q 300 215 600 255 T 1140 245" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" values="0;-40" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 80 65 Q 350 95 650 55 T 1120 75" stroke-dasharray="8 12">
+      <animate attributeName="stroke-dashoffset" values="0;40" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Floating Protocol Pills (Background Layer) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#94a3b8">
+    <g transform="translate(80, 42)">
+      <rect width="74" height="26" rx="13" fill="url(#pillGrad)" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="37" y="17" text-anchor="middle" fill="#bae6fd">SMTP</text>
+      <animateTransform attributeName="transform" type="translate" values="80,42; 80,36; 80,42" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(1030, 46)">
+      <rect width="88" height="26" rx="13" fill="url(#pillGrad)" stroke="#818cf8" stroke-opacity="0.35"/>
+      <text x="44" y="17" text-anchor="middle" fill="#c7d2fe">REST API</text>
+      <animateTransform attributeName="transform" type="translate" values="1030,46; 1030,52; 1030,46" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(110, 256)">
+      <rect width="98" height="26" rx="13" fill="url(#pillGrad)" stroke="#c084fc" stroke-opacity="0.35"/>
+      <text x="49" y="17" text-anchor="middle" fill="#e9d5ff">DKIM / SPF</text>
+      <animateTransform attributeName="transform" type="translate" values="110,256; 110,250; 110,256" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(980, 252)">
+      <rect width="104" height="26" rx="13" fill="url(#pillGrad)" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="52" y="17" text-anchor="middle" fill="#bae6fd">WEBHOOKS</text>
+      <animateTransform attributeName="transform" type="translate" values="980,252; 980,258; 980,252" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Highest Paint Order) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="138" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Transactional Email API
+    </text>
+    <rect x="440" y="156" width="320" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="600" y="196" font-size="19" font-weight="500" fill="#cbd5e1">
+      High-Deliverability SMTP/REST APIs, Self-Hosted MTAs &amp; Email Infrastructure
+    </text>
+    <text x="600" y="226" font-size="14" font-weight="400" fill="#94a3b8">
+      Curated SaaS Platforms &amp; Open-Source GitHub Projects
+    </text>
+  </g>
+</svg>
